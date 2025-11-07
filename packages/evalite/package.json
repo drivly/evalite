@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@types/ws": "^8.5.13",
-    "ai": "^4.0.10",
+    "ai": "^5.0.52",
     "autoevals": "^0.0.108",
     "unstorage": "^1.13.1"
   }
